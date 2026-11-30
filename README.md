@@ -11,7 +11,7 @@ This work was supported by NASA under Award No. 80NSSC24K0863.
 
 # Tutorial 
 
-([Download the tutorial as an HTML file](https://github.com/user-attachments/files/35647079/SpectralViewer-Tutorial-compressed.html))
+[Download the tutorial as an HTML file](https://github.com/user-attachments/files/35647079/SpectralViewer-Tutorial-compressed.html)
 
 This tutorial walks through extracting a spectrum, comparing it with reference spectra, exploring spectra from multiple locations and sensors, drawing a mineral abundance transect, and exporting results.
 
